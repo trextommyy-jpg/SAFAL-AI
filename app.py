@@ -1,6 +1,4 @@
-
-
-from flask import Flask, render_template_string, send_from_directory
+from flask import Flask, render_template, send_from_directory
 
 app = Flask(__name__)
 @app.route("/googlec029c6fc44e35910.html")
