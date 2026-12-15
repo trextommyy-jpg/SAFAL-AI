@@ -1,8 +1,14 @@
 
 
-from flask import Flask, render_template
+from flask import Flask, render_template_string, send_from_directory
 
 app = Flask(__name__)
+@app.route("/googlec029c6fc44e35910.html")
+def google_verify():
+    return send_from_directory(
+        ".",
+        "googlec029c6fc44e35910.html")
+    
 
 @app.route("/")
 def home():
